@@ -1,0 +1,482 @@
+{
+ "u4_s003": {
+  "queries": [
+   {
+    "q": "Neolithic settlement mudbrick house",
+    "kind": "object"
+   },
+   {
+    "q": "Mehrgarh archaeological site",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s004": {
+  "queries": [
+   {
+    "q": "Mehrgarh archaeological site",
+    "kind": "object"
+   },
+   {
+    "q": "Mehrgarh pottery",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s005": {
+  "queries": [
+   {
+    "q": "Mehrgarh mudbrick",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s007": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro ruins street",
+    "kind": "object"
+   },
+   {
+    "q": "Harappan brick wall",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s008": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro street grid",
+    "kind": "object"
+   },
+   {
+    "q": "Mohenjo-daro ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s009": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro bathroom drain",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s010": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro drainage",
+    "kind": "object"
+   },
+   {
+    "q": "Harappan drain",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s011": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro Great Bath",
+    "kind": "object"
+   },
+   {
+    "q": "Dholavira stadium",
+    "kind": "object"
+   },
+   {
+    "q": "Harappa granary",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s012": {
+  "queries": [
+   {
+    "q": "Lothal dockyard",
+    "kind": "object"
+   },
+   {
+    "q": "Kalibangan",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s013": {
+  "queries": [
+   {
+    "q": "Harappan beads carnelian",
+    "kind": "object"
+   },
+   {
+    "q": "Harappan jewellery",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s014": {
+  "queries": [
+   {
+    "q": "Rakhigarhi Haryana",
+    "kind": "object"
+   },
+   {
+    "q": "Rakhigarhi excavation",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s015": {
+  "queries": [
+   {
+    "q": "Rakhigarhi mound",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s016": {
+  "queries": [
+   {
+    "q": "Alchemy laboratory medieval",
+    "kind": "object"
+   },
+   {
+    "q": "Mortar and pestle",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s017": {
+  "queries": [
+   {
+    "q": "Distillation apparatus",
+    "kind": "object"
+   },
+   {
+    "q": "Crucible",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s019": {
+  "queries": [
+   {
+    "q": "Crucible furnace",
+    "kind": "object"
+   },
+   {
+    "q": "Mortar and pestle",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s020": {
+  "queries": [
+   {
+    "q": "Distillation apparatus",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s021": {
+  "queries": [
+   {
+    "q": "Sugarcane juice pressing",
+    "kind": "object"
+   },
+   {
+    "q": "Plant extract pressing",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s023": {
+  "queries": [
+   {
+    "q": "Indigo dye India",
+    "kind": "object"
+   },
+   {
+    "q": "Turmeric powder",
+    "kind": "object"
+   },
+   {
+    "q": "Henna powder",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s024": {
+  "queries": [
+   {
+    "q": "Red ochre pigment",
+    "kind": "object"
+   },
+   {
+    "q": "Madder dye",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s025": {
+  "queries": [
+   {
+    "q": "Lime mortar",
+    "kind": "object"
+   },
+   {
+    "q": "Brick masonry",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s026": {
+  "queries": [
+   {
+    "q": "Lime kiln",
+    "kind": "object"
+   },
+   {
+    "q": "Quicklime",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s027": {
+  "queries": [
+   {
+    "q": "Portland cement",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s028": {
+  "queries": [
+   {
+    "q": "Ancient glass beads",
+    "kind": "object"
+   },
+   {
+    "q": "Glassblowing",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s029": {
+  "queries": [
+   {
+    "q": "Painted Grey Ware",
+    "kind": "object"
+   },
+   {
+    "q": "Northern Black Polished Ware",
+    "kind": "object"
+   },
+   {
+    "q": "Black and red ware",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s030": {
+  "queries": [
+   {
+    "q": "Ceramic tiles",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s031": {
+  "queries": [
+   {
+    "q": "Zawar mines Rajasthan",
+    "kind": "object"
+   },
+   {
+    "q": "Ancient iron smelting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s033": {
+  "queries": [
+   {
+    "q": "Lost-wax casting",
+    "kind": "object"
+   },
+   {
+    "q": "Chola bronze casting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s034": {
+  "queries": [
+   {
+    "q": "Wootz steel",
+    "kind": "object"
+   },
+   {
+    "q": "Damascus steel blade",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s035": {
+  "queries": [
+   {
+    "q": "Zawar zinc mines",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s036": {
+  "queries": [
+   {
+    "q": "Zinc distillation retort",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s037": {
+  "queries": [
+   {
+    "q": "Agnicayana Vedic fire altar",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s038": {
+  "queries": [
+   {
+    "q": "Sulba Sutra manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s040": {
+  "queries": [
+   {
+    "q": "Arthashastra manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Rani ki vav stepwell",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s041": {
+  "queries": [
+   {
+    "q": "Adalaj stepwell",
+    "kind": "object"
+   },
+   {
+    "q": "Jali stone screen ventilation",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s042": {
+  "queries": [
+   {
+    "q": "Iron pillar of Delhi",
+    "kind": "object"
+   },
+   {
+    "q": "Qutub Minar iron pillar",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s043": {
+  "queries": [
+   {
+    "q": "Iron pillar of Delhi",
+    "kind": "object"
+   },
+   {
+    "q": "Forge welding",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s044": {
+  "queries": [
+   {
+    "q": "Iron pillar of Delhi surface",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s045": {
+  "queries": [
+   {
+    "q": "Iron pillar of Delhi",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s046": {
+  "queries": [
+   {
+    "q": "Lothal dockyard",
+    "kind": "object"
+   },
+   {
+    "q": "Ancient Indian ship",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s047": {
+  "queries": [
+   {
+    "q": "Lothal dockyard basin",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s049": {
+  "queries": [
+   {
+    "q": "Bet Dwarka island",
+    "kind": "object"
+   },
+   {
+    "q": "Bet Dwarka coast",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s050": {
+  "queries": [
+   {
+    "q": "Stone anchor underwater archaeology",
+    "kind": "object"
+   },
+   {
+    "q": "Bet Dwarka",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s051": {
+  "queries": [
+   {
+    "q": "Underwater archaeology anchor",
+    "kind": "object"
+   }
+  ]
+ },
+ "u4_s052": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro ruins",
+    "kind": "object"
+   }
+  ]
+ }
+}
