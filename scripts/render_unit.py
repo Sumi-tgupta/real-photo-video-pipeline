@@ -126,7 +126,7 @@ silent = B / "silent.mp4"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(silent)], check=True)
 final = OUT / f"unit{unit}.mp4"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(silent), "-i", audio, "-map", "0:v", "-map", "1:a",
-                "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(final)], check=True)
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-shortest", str(final)], check=True)
 (OUT / f"credits_unit{unit}.txt").write_text("\n".join(sorted(set(credits))) + ("\n" if credits else ""))
 
 # ---- 4. report ----
