@@ -1,0 +1,63 @@
+name: 3-render (Manim + real photos -> mp4)
+on:
+  workflow_dispatch:
+    inputs:
+      units: { description: "units, comma separated", default: "3,4,5" }
+      fps: { description: "fps", default: "24" }
+      quality: { description: "1080 | 720", default: "1080" }
+      format: { description: "16:9 | 9:16", default: "16:9" }
+      limit_scenes: { description: "test: sirf pehle N scenes (0 = poora video)", default: "0" }
+      workers: { description: "parallel manim processes (private repo 2, public 4)", default: "2" }
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          print("matrix=" + json.dumps([u.strip() for u in "${{ inputs.units }}".split(",") if u.strip()]))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        unit: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - name: system deps
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg libcairo2-dev libpango1.0-dev pkg-config python3-dev fonts-noto-core
+          fc-cache -f
+      - run: pip install manim Pillow requests
+      - name: render
+        env:
+          FPS: ${{ inputs.fps }}
+          QUALITY: ${{ inputs.quality }}
+          FORMAT: ${{ inputs.format }}
+          LIMIT_SCENES: ${{ inputs.limit_scenes }}
+          WORKERS: ${{ inputs.workers }}
+        run: python scripts/render_unit.py ${{ matrix.unit }}
+      - name: job summary
+        if: always()
+        run: cat out/report_unit${{ matrix.unit }}.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: release (mp4 + credits + report)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          U=${{ matrix.unit }}
+          TAG="unit${U}-run${{ github.run_number }}"
+          FLAGS=""; [ "${{ inputs.limit_scenes }}" != "0" ] && FLAGS="--prerelease" && TAG="test-$TAG"
+          gh release create "$TAG" out/unit$U.mp4 out/credits_unit$U.txt out/report_unit$U.md \
+            --title "Unit $U video (run ${{ github.run_number }})" --notes-file out/report_unit$U.md $FLAGS
+      - run: bash scripts/gitpush.sh "render report unit ${{ matrix.unit }}" work/unit${{ matrix.unit }}/report.md

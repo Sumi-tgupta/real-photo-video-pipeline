@@ -1,0 +1,25 @@
+name: 2-search (Wikimedia Commons candidates)
+on:
+  workflow_dispatch:
+    inputs:
+      units: { description: "units, comma separated", default: "3,4,5" }
+      year_tol: { description: "person photo: scene year se max farak", default: "4" }
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests
+      - name: search each unit
+        env:
+          YEAR_TOL: ${{ inputs.year_tol }}
+        run: |
+          for u in $(echo "${{ inputs.units }}" | tr ',' ' '); do
+            if [ -f work/unit$u/annotations.json ]; then python scripts/search_commons.py $u; else echo "unit $u: annotations.json nahi hai, skip"; fi
+          done
+      - run: bash scripts/gitpush.sh "commons candidates" work

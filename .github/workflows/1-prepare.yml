@@ -1,0 +1,39 @@
+name: 1-prepare (transcribe + scene draft)
+on:
+  workflow_dispatch:
+    inputs:
+      units: { description: "units, comma separated", default: "3,4,5" }
+      model: { description: "whisper model (small/medium/large-v3)", default: "medium" }
+      language: { description: "hi | en | auto", default: "hi" }
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          print("matrix=" + json.dumps([u.strip() for u in "${{ inputs.units }}".split(",") if u.strip()]))
+          PY
+  transcribe:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        unit: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install faster-whisper
+      - run: python scripts/transcribe.py ${{ matrix.unit }}
+        env:
+          WHISPER_MODEL: ${{ inputs.model }}
+          WHISPER_LANG: ${{ inputs.language }}
+      - run: bash scripts/gitpush.sh "transcribe unit ${{ matrix.unit }}" work/unit${{ matrix.unit }}
