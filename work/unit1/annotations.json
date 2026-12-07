@@ -1,0 +1,422 @@
+{
+ "u1_s004": {
+  "queries": [
+   {
+    "q": "Himalaya mountains Nepal",
+    "kind": "object"
+   },
+   {
+    "q": "Gondwana supercontinent map",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s005": {
+  "queries": [
+   {
+    "q": "Himalayas Everest range",
+    "kind": "object"
+   },
+   {
+    "q": "Indo-Gangetic Plain satellite",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s006": {
+  "queries": [
+   {
+    "q": "Ganges river India",
+    "kind": "object"
+   },
+   {
+    "q": "Indian Ocean coast fishing boats India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s008": {
+  "queries": [
+   {
+    "q": "Mehrgarh archaeological site",
+    "kind": "object"
+   },
+   {
+    "q": "Harappa archaeological site",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s009": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro Great Bath",
+    "kind": "object"
+   },
+   {
+    "q": "Indus Valley seal",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s011": {
+  "queries": [
+   {
+    "q": "Rakhigarhi excavation",
+    "kind": "object"
+   },
+   {
+    "q": "Ashoka pillar inscription",
+    "kind": "object"
+   },
+   {
+    "q": "Rigveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s013": {
+  "queries": [
+   {
+    "q": "Rigveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s014": {
+  "queries": [
+   {
+    "q": "Ghaggar river",
+    "kind": "object"
+   },
+   {
+    "q": "Thar desert satellite",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s016": {
+  "queries": [
+   {
+    "q": "Ghaggar-Hakra river bed",
+    "kind": "object"
+   },
+   {
+    "q": "Ghaggar river Rajasthan",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s017": {
+  "queries": [
+   {
+    "q": "Kalibangan excavated site",
+    "kind": "object"
+   },
+   {
+    "q": "Ghaggar river",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s019": {
+  "queries": [
+   {
+    "q": "Ghaggar river",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s020": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro ruins",
+    "kind": "object"
+   },
+   {
+    "q": "Harappa ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s021": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro Great Bath",
+    "kind": "object"
+   },
+   {
+    "q": "Dholavira reservoir",
+    "kind": "object"
+   },
+   {
+    "q": "Lothal dockyard",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s022": {
+  "queries": [
+   {
+    "q": "Kalibangan Harappan",
+    "kind": "object"
+   },
+   {
+    "q": "Rakhigarhi mound",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s023": {
+  "queries": [
+   {
+    "q": "Harappan drainage Mohenjo-daro",
+    "kind": "object"
+   },
+   {
+    "q": "Dholavira water reservoir",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s024": {
+  "queries": [
+   {
+    "q": "Dancing girl Mohenjo-daro bronze",
+    "kind": "object"
+   },
+   {
+    "q": "Pashupati seal",
+    "kind": "object"
+   },
+   {
+    "q": "Harappan pottery",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s025": {
+  "queries": [
+   {
+    "q": "Indus script seal",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s026": {
+  "queries": [
+   {
+    "q": "Mohenjo-daro street",
+    "kind": "object"
+   },
+   {
+    "q": "Harappan brick",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s029": {
+  "queries": [
+   {
+    "q": "Rigveda manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Ramayana manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s030": {
+  "queries": [
+   {
+    "q": "Mahabharata manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Puranas manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s034": {
+  "queries": [
+   {
+    "q": "Rigveda manuscript Devanagari",
+    "kind": "object"
+   },
+   {
+    "q": "Vedic palm leaf manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s038": {
+  "queries": [
+   {
+    "q": "Sanskrit palm leaf manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s040": {
+  "queries": [
+   {
+    "q": "Buddha statue Gandhara",
+    "kind": "object"
+   },
+   {
+    "q": "Jain Tirthankara statue",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s042": {
+  "queries": [
+   {
+    "q": "Gurukul ancient India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s044": {
+  "queries": [
+   {
+    "q": "Taxila Dharmarajika stupa",
+    "kind": "object"
+   },
+   {
+    "q": "Taxila museum",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s045": {
+  "queries": [
+   {
+    "q": "Taxila ruins Jaulian",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s046": {
+  "queries": [
+   {
+    "q": "Chanakya statue",
+    "kind": "object"
+   },
+   {
+    "q": "Arthashastra manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s047": {
+  "queries": [
+   {
+    "q": "Panini statue",
+    "kind": "object"
+   },
+   {
+    "q": "Taxila ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s048": {
+  "queries": [
+   {
+    "q": "Nalanda ruins Bihar",
+    "kind": "object"
+   },
+   {
+    "q": "Nalanda mahavihara",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s049": {
+  "queries": [
+   {
+    "q": "Nalanda monastery cells",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s050": {
+  "queries": [
+   {
+    "q": "Nalanda ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s051": {
+  "queries": [
+   {
+    "q": "Xuanzang statue",
+    "kind": "object"
+   },
+   {
+    "q": "Nalanda ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s053": {
+  "queries": [
+   {
+    "q": "Brahmi numerals",
+    "kind": "object"
+   },
+   {
+    "q": "Bakhshali manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s054": {
+  "queries": [
+   {
+    "q": "Brahmasphutasiddhanta manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Astrolabe Arabic",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s055": {
+  "queries": [
+   {
+    "q": "Sushruta statue",
+    "kind": "object"
+   },
+   {
+    "q": "Borobudur temple Java",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s056": {
+  "queries": [
+   {
+    "q": "Ashtadhyayi manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u1_s057": {
+  "queries": [
+   {
+    "q": "Nalanda ruins",
+    "kind": "object"
+   },
+   {
+    "q": "Mohenjo-daro Great Bath",
+    "kind": "object"
+   }
+  ]
+ }
+}
