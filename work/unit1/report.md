@@ -2,13 +2,13 @@
 
 | item | count |
 |---|---|
-| scenes total | 5 |
-| scenes jinke liye photo dhundi (annotated) | 2 |
-| photos mili aur lagi | 2 |
+| scenes total | 59 |
+| scenes jinke liye photo dhundi (annotated) | 37 |
+| photos mili aur lagi | 34 |
 | photos skip (skip list, galat match) | 14 |
-| annotated par photo nahi mili -> fallback | 0 |
-| kinetic-text fallback scenes (total) | 3 |
+| annotated par photo nahi mili -> fallback | 3 |
+| kinetic-text fallback scenes (total) | 25 |
 
-Abstract scenes (photo nahi dhundi): 3
-Fallback after search: -
+Abstract scenes (photo nahi dhundi): 22
+Fallback after search: u1_s042, u1_s047, u1_s056
 Download/render failures: -
