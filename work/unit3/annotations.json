@@ -1,0 +1,346 @@
+{
+ "u3_s009": {
+  "queries": [
+   {
+    "q": "Philosophiae Naturalis Principia Mathematica",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s011": {
+  "queries": [
+   {
+    "q": "Daniell cell",
+    "kind": "object"
+   },
+   {
+    "q": "Galvanic cell zinc copper",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s012": {
+  "queries": [
+   {
+    "q": "Voltaic pile",
+    "kind": "object"
+   },
+   {
+    "q": "Baghdad Battery",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s015": {
+  "queries": [
+   {
+    "q": "Pushpaka Vimana Ramayana painting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s016": {
+  "queries": [
+   {
+    "q": "Airfoil lift diagram",
+    "kind": "object"
+   },
+   {
+    "q": "Aircraft wing",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s018": {
+  "queries": [
+   {
+    "q": "Nasadiya Sukta Rigveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s019": {
+  "queries": [
+   {
+    "q": "Rigveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s020": {
+  "queries": [
+   {
+    "q": "Cosmic microwave background",
+    "kind": "object"
+   },
+   {
+    "q": "Hubble Deep Field",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s021": {
+  "queries": [
+   {
+    "q": "Hubble Ultra Deep Field",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s022": {
+  "queries": [
+   {
+    "q": "Hindu calendar almanac",
+    "kind": "object"
+   },
+   {
+    "q": "Panchangam",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s024": {
+  "queries": [
+   {
+    "q": "Panchangam Hindu almanac",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s025": {
+  "queries": [
+   {
+    "q": "Lunar phases",
+    "kind": "object"
+   },
+   {
+    "q": "Phases of the Moon",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s026": {
+  "queries": [
+   {
+    "q": "Jantar Mantar Jaipur",
+    "kind": "object"
+   },
+   {
+    "q": "Jantar Mantar Delhi",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s028": {
+  "queries": [
+   {
+    "q": "Brahmasphutasiddhanta manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Panchasiddhantika manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s029": {
+  "queries": [
+   {
+    "q": "Sun solar flare",
+    "kind": "object"
+   },
+   {
+    "q": "Earth from space",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s030": {
+  "queries": [
+   {
+    "q": "Full moon",
+    "kind": "object"
+   },
+   {
+    "q": "Lunar phases",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s031": {
+  "queries": [
+   {
+    "q": "Total solar eclipse corona",
+    "kind": "object"
+   },
+   {
+    "q": "Solar eclipse diamond ring",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s032": {
+  "queries": [
+   {
+    "q": "Total lunar eclipse",
+    "kind": "object"
+   },
+   {
+    "q": "Lunar eclipse sequence",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s033": {
+  "queries": [
+   {
+    "q": "Solar eclipse diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s034": {
+  "queries": [
+   {
+    "q": "Eclipse viewing glasses",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s035": {
+  "queries": [
+   {
+    "q": "Lunar orbit inclination diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s036": {
+  "queries": [
+   {
+    "q": "Aryabhatiya manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Aryabhata statue IUCAA Pune",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s037": {
+  "queries": [
+   {
+    "q": "Sailing boat river",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s038": {
+  "queries": [
+   {
+    "q": "Earth axial tilt seasons diagram",
+    "kind": "object"
+   },
+   {
+    "q": "Earth rotation",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s039": {
+  "queries": [
+   {
+    "q": "Jantar Mantar Jaipur Samrat Yantra",
+    "kind": "object"
+   },
+   {
+    "q": "Jai Prakash Yantra",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s040": {
+  "queries": [
+   {
+    "q": "Samrat Yantra Jantar Mantar",
+    "kind": "object"
+   },
+   {
+    "q": "Jai Prakash Yantra Jantar Mantar",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s041": {
+  "queries": [
+   {
+    "q": "Brahmi numerals",
+    "kind": "object"
+   },
+   {
+    "q": "Bakhshali manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s042": {
+  "queries": [
+   {
+    "q": "Bakhshali manuscript zero",
+    "kind": "object"
+   },
+   {
+    "q": "Gwalior zero inscription",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s043": {
+  "queries": [
+   {
+    "q": "Hindu-Arabic numerals evolution",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s044": {
+  "queries": [
+   {
+    "q": "Pi circle diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s046": {
+  "queries": [
+   {
+    "q": "Madhava statue Irinjalakuda",
+    "kind": "object"
+   },
+   {
+    "q": "Kerala School of Astronomy and Mathematics",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s049": {
+  "queries": [
+   {
+    "q": "Pythagorean theorem proof",
+    "kind": "object"
+   },
+   {
+    "q": "Sulba Sutra",
+    "kind": "object"
+   }
+  ]
+ },
+ "u3_s051": {
+  "queries": [
+   {
+    "q": "Vedic Mathematics book Bharati Krishna Tirthaji",
+    "kind": "object"
+   }
+  ]
+ }
+}
