@@ -1,0 +1,422 @@
+{
+ "u2_s004": {
+  "queries": [
+   {
+    "q": "Ajanta caves painting",
+    "kind": "object"
+   },
+   {
+    "q": "Madhubani painting",
+    "kind": "object"
+   },
+   {
+    "q": "Warli painting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s005": {
+  "queries": [
+   {
+    "q": "Ajanta cave paintings",
+    "kind": "object"
+   },
+   {
+    "q": "Chola bronze Nataraja",
+    "kind": "object"
+   },
+   {
+    "q": "Khajuraho temple sculpture",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s006": {
+  "queries": [
+   {
+    "q": "Konark Sun Temple",
+    "kind": "object"
+   },
+   {
+    "q": "Meenakshi temple Madurai",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s007": {
+  "queries": [
+   {
+    "q": "Samaveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s008": {
+  "queries": [
+   {
+    "q": "Sitar",
+    "kind": "object"
+   },
+   {
+    "q": "Veena instrument",
+    "kind": "object"
+   },
+   {
+    "q": "Sarod",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s009": {
+  "queries": [
+   {
+    "q": "Tabla and bayan",
+    "kind": "object"
+   },
+   {
+    "q": "Mridangam",
+    "kind": "object"
+   },
+   {
+    "q": "Manjira",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s012": {
+  "queries": [
+   {
+    "q": "Natya Shastra manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Nataraja temple Chidambaram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s014": {
+  "queries": [
+   {
+    "q": "Nataraja bronze Chola",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s015": {
+  "queries": [
+   {
+    "q": "Chola bronze Nataraja",
+    "kind": "object"
+   },
+   {
+    "q": "Nataraja statue",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s016": {
+  "queries": [
+   {
+    "q": "Nataraja statue CERN",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s017": {
+  "queries": [
+   {
+    "q": "Lost-wax casting bronze",
+    "kind": "object"
+   },
+   {
+    "q": "Swamimalai bronze casting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s018": {
+  "queries": [
+   {
+    "q": "Nataraja statue CERN",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s019": {
+  "queries": [
+   {
+    "q": "Sanskrit palm leaf manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s020": {
+  "queries": [
+   {
+    "q": "Upanishad manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Mahabharata manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s021": {
+  "queries": [
+   {
+    "q": "Palm leaf manuscript Sanskrit",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s022": {
+  "queries": [
+   {
+    "q": "Agastya statue",
+    "kind": "object"
+   },
+   {
+    "q": "Tamil palm leaf manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s023": {
+  "queries": [
+   {
+    "q": "Voltaic pile",
+    "kind": "object"
+   },
+   {
+    "q": "Baghdad Battery",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s027": {
+  "queries": [
+   {
+    "q": "Valmiki Ramayana manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Ramayana illustration",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s028": {
+  "queries": [
+   {
+    "q": "Ramayana manuscript painting",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s029": {
+  "queries": [
+   {
+    "q": "Patanjali statue Haridwar",
+    "kind": "object"
+   },
+   {
+    "q": "Yoga Sutras manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s030": {
+  "queries": [
+   {
+    "q": "Yoga Sutras manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s031": {
+  "queries": [
+   {
+    "q": "Patanjali statue",
+    "kind": "object"
+   },
+   {
+    "q": "Vyasa Mahabharata manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s032": {
+  "queries": [
+   {
+    "q": "Bhagavad Gita manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Mahabharata manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s034": {
+  "queries": [
+   {
+    "q": "Brihadaranyaka Upanishad manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s039": {
+  "queries": [
+   {
+    "q": "Ashtadhyayi manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Panini statue",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s040": {
+  "queries": [
+   {
+    "q": "Thiruvalluvar statue Kanyakumari",
+    "kind": "object"
+   },
+   {
+    "q": "Tirukkural manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s041": {
+  "queries": [
+   {
+    "q": "Thiruvalluvar statue Kanyakumari",
+    "kind": "object"
+   },
+   {
+    "q": "Charaka Samhita manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s042": {
+  "queries": [
+   {
+    "q": "Sushruta Samhita manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Ancient surgical instruments",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s043": {
+  "queries": [
+   {
+    "q": "Sushruta statue",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s045": {
+  "queries": [
+   {
+    "q": "Nagarjunakonda ruins",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s049": {
+  "queries": [
+   {
+    "q": "Sulba Sutra manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s050": {
+  "queries": [
+   {
+    "q": "Aryabhata statue",
+    "kind": "object"
+   },
+   {
+    "q": "Aryabhatiya manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s051": {
+  "queries": [
+   {
+    "q": "Brihat Samhita manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s052": {
+  "queries": [
+   {
+    "q": "Siddhanta Shiromani manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s056": {
+  "queries": [
+   {
+    "q": "Adi Shankaracharya statue",
+    "kind": "object"
+   },
+   {
+    "q": "Sringeri Sharada Peetham",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s057": {
+  "queries": [
+   {
+    "q": "Sringeri temple",
+    "kind": "object"
+   },
+   {
+    "q": "Jagannath Temple Puri",
+    "kind": "object"
+   },
+   {
+    "q": "Dwarka temple",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s058": {
+  "queries": [
+   {
+    "q": "Arthashastra manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Kautilya statue",
+    "kind": "object"
+   }
+  ]
+ },
+ "u2_s059": {
+  "queries": [
+   {
+    "q": "Maurya Empire map",
+    "kind": "object"
+   },
+   {
+    "q": "Ashoka pillar Sarnath",
+    "kind": "object"
+   }
+  ]
+ }
+}
