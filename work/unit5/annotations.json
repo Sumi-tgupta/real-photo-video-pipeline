@@ -1,0 +1,350 @@
+{
+ "u5_s003": {
+  "queries": [
+   {
+    "q": "Plant morphology diagram",
+    "kind": "object"
+   },
+   {
+    "q": "Plant anatomy diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s004": {
+  "queries": [
+   {
+    "q": "Charaka Samhita manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s006": {
+  "queries": [
+   {
+    "q": "Xylem phloem cross section",
+    "kind": "object"
+   },
+   {
+    "q": "Chloroplast",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s007": {
+  "queries": [
+   {
+    "q": "Photosynthesis diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s009": {
+  "queries": [
+   {
+    "q": "Vrikshayurveda manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Seed germination",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s011": {
+  "queries": [
+   {
+    "q": "Crescograph Jagadish Chandra Bose",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s012": {
+  "queries": [
+   {
+    "q": "Human heart anatomy diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s013": {
+  "queries": [
+   {
+    "q": "Ayurveda dosha diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s017": {
+  "queries": [
+   {
+    "q": "Cadaver dissection anatomy historical",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s018": {
+  "queries": [
+   {
+    "q": "Epithelial tissue histology",
+    "kind": "object"
+   },
+   {
+    "q": "Muscle tissue histology",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s019": {
+  "queries": [
+   {
+    "q": "Human lungs anatomy",
+    "kind": "object"
+   },
+   {
+    "q": "Kidney anatomy",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s021": {
+  "queries": [
+   {
+    "q": "Human digestive system diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s023": {
+  "queries": [
+   {
+    "q": "Human respiratory system diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s024": {
+  "queries": [
+   {
+    "q": "Red blood cells",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s026": {
+  "queries": [
+   {
+    "q": "Hypothalamus diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s027": {
+  "queries": [
+   {
+    "q": "Paddy field India",
+    "kind": "object"
+   },
+   {
+    "q": "Bullock plough India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s028": {
+  "queries": [
+   {
+    "q": "Soil horizons profile",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s029": {
+  "queries": [
+   {
+    "q": "Seed sowing",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s030": {
+  "queries": [
+   {
+    "q": "Rani ki vav stepwell",
+    "kind": "object"
+   },
+   {
+    "q": "Rainwater harvesting India",
+    "kind": "object"
+   },
+   {
+    "q": "Agrasen ki Baoli",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s031": {
+  "queries": [
+   {
+    "q": "Paddy field monsoon",
+    "kind": "object"
+   },
+   {
+    "q": "Cotton field India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s032": {
+  "queries": [
+   {
+    "q": "Wheat field India",
+    "kind": "object"
+   },
+   {
+    "q": "Mustard field",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s033": {
+  "queries": [
+   {
+    "q": "Crop rotation",
+    "kind": "object"
+   },
+   {
+    "q": "Compost",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s034": {
+  "queries": [
+   {
+    "q": "Brihat Samhita manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s035": {
+  "queries": [
+   {
+    "q": "Western Ghats forest",
+    "kind": "object"
+   },
+   {
+    "q": "Forest biodiversity India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s036": {
+  "queries": [
+   {
+    "q": "Bhumi Sukta Atharvaveda manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s038": {
+  "queries": [
+   {
+    "q": "Forest India biodiversity",
+    "kind": "object"
+   },
+   {
+    "q": "Western Ghats forest",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s039": {
+  "queries": [
+   {
+    "q": "Agrasen ki Baoli",
+    "kind": "object"
+   },
+   {
+    "q": "Rainwater harvesting tank",
+    "kind": "object"
+   },
+   {
+    "q": "Johad",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s040": {
+  "queries": [
+   {
+    "q": "Food chain diagram",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s041": {
+  "queries": [
+   {
+    "q": "Water pollution river",
+    "kind": "object"
+   },
+   {
+    "q": "Soil erosion",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s042": {
+  "queries": [
+   {
+    "q": "Charaka Samhita manuscript",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s046": {
+  "queries": [
+   {
+    "q": "Ayurvedic medicinal plants",
+    "kind": "object"
+   },
+   {
+    "q": "Ashwagandha",
+    "kind": "object"
+   },
+   {
+    "q": "Triphala",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s048": {
+  "queries": [
+   {
+    "q": "Cholera epidemic map",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s051": {
+  "queries": [
+   {
+    "q": "Sushruta Samhita manuscript",
+    "kind": "object"
+   },
+   {
+    "q": "Ancient surgical instruments India",
+    "kind": "object"
+   }
+  ]
+ },
+ "u5_s052": {
+  "queries": [
+   {
+    "q": "Sushruta statue",
+    "kind": "object"
+   }
+  ]
+ }
+}
