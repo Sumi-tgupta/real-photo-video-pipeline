@@ -1,0 +1,44 @@
+u4_s003: 8 kept, dropped {'small': 1}
+u4_s004: 5 kept, dropped {'small': 3}
+u4_s005: 0 kept, dropped {}
+u4_s007: 5 kept, dropped {}
+u4_s008: 6 kept, dropped {}
+u4_s009: 0 kept, dropped {}
+u4_s010: 3 kept, dropped {}
+u4_s011: 7 kept, dropped {}
+u4_s012: 8 kept, dropped {'license': 6, 'small': 2}
+u4_s013: 4 kept, dropped {}
+u4_s014: 4 kept, dropped {}
+u4_s015: 0 kept, dropped {}
+u4_s016: 4 kept, dropped {}
+u4_s017: 8 kept, dropped {'small': 3}
+u4_s019: 8 kept, dropped {'small': 10}
+u4_s020: 4 kept, dropped {'small': 1}
+u4_s021: 7 kept, dropped {'license': 18, 'small': 4}
+u4_s023: 8 kept, dropped {'small': 12}
+u4_s024: 8 kept, dropped {}
+u4_s025: 8 kept, dropped {}
+u4_s026: 8 kept, dropped {'small': 7}
+u4_s027: 4 kept, dropped {'small': 2}
+u4_s028: 8 kept, dropped {'small': 1}
+u4_s029: 8 kept, dropped {'small': 2}
+u4_s030: 4 kept, dropped {}
+u4_s031: 4 kept, dropped {'small': 1}
+u4_s033: 5 kept, dropped {}
+u4_s034: 8 kept, dropped {'small': 2}
+u4_s035: 0 kept, dropped {}
+u4_s036: 0 kept, dropped {'small': 5}
+u4_s037: 4 kept, dropped {}
+u4_s038: 0 kept, dropped {}
+u4_s040: 7 kept, dropped {'small': 3}
+u4_s041: 5 kept, dropped {'small': 3}
+u4_s042: 8 kept, dropped {}
+u4_s043: 8 kept, dropped {'small': 1}
+u4_s044: 4 kept, dropped {}
+u4_s045: 4 kept, dropped {}
+u4_s046: 8 kept, dropped {'small': 5, 'license': 10}
+u4_s047: 0 kept, dropped {}
+u4_s049: 8 kept, dropped {}
+u4_s050: 4 kept, dropped {}
+u4_s051: 4 kept, dropped {'small': 1}
+u4_s052: 4 kept, dropped {}
